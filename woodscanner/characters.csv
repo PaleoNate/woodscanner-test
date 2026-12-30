@@ -1,0 +1,114 @@
+character,kind,class,features,menu
+Growth rings,ordered,indistinct,2,all woods
+Growth rings,ordered,distinct,1,all woods
+Porosity,ordered,DP,5,all woods
+Porosity,ordered,SRP,4,all woods
+Porosity,ordered,RP,3,all woods
+Vessels in tangential bands,feature,,6,all woods
+Vessels in diagonal/radial pattern,feature,,7,all woods
+Vessels in dendritic pattern,feature,,8,all woods
+Vessels exclusively solitary,feature,,9,all woods
+Radial multiples of 4 or more,feature,,10,all woods
+Vessel clusters common,feature,,11,all woods
+Solitary vessels angular,feature,,12,modern only
+Perforation plates,ordered,simple,13,all woods
+Perforation plates,ordered,scalariform,14,all woods
+Bars per perforation plate,ordered,10 or fewer,15,all woods
+Bars per perforation plate,ordered,10-20,16,all woods
+Bars per perforation plate,ordered,20-40,17,all woods
+Bars per perforation plate,ordered,40 or more,18,all woods
+Reticulate/foraminate plates,feature,,19,modern only
+Intervessel pit arrangement,ordered,scalariform,20,all woods
+Intervessel pit arrangement,ordered,opposite,21,all woods
+Intervessel pit arrangement,ordered,alternate,22,all woods
+Intervessel pit size,ordered,4 um or less,24,all woods
+Intervessel pit size,ordered,4-10 um,25 26,all woods
+Intervessel pit size,ordered,10 um or more,27,all woods
+Vestured pits,feature,,29,modern only
+Vessel-ray pits,ordered,bordered,30,all woods
+Vessel-ray pits,ordered,reduced borders,300 31 32,all woods
+Helical thickenings in vessels,feature,,36 37 38 39,all woods
+Vessel diameter,ordered,narrow,40,all woods
+Vessel diameter,ordered,medium,41,all woods
+Vessel diameter,ordered,wide,42,all woods
+Vessel diameter,ordered,very wide,43,all woods
+Two vessel diameter classes,feature,,45,modern only
+Vessels per mm2,ordered,5 or fewer,46,all woods
+Vessels per mm2,ordered,5-20,47,all woods
+Vessels per mm2,ordered,20-40,48,all woods
+Vessels per mm2,ordered,40-100,49,all woods
+Vessels per mm2,ordered,100 or more,50,all woods
+Vessel element length,ordered,350 um or less,52,all woods
+Vessel element length,ordered,350-800 um,53,all woods
+Vessel element length,ordered,800 um or more,54,all woods
+Tyloses common,feature,,56,all woods
+Vesselless wood,feature,,59,modern only
+Vascular/vasicentric tracheids,feature,,60,all woods
+Fibre pits,ordered,simple to minutely bordered,61,all woods
+Fibre pits,ordered,distinctly bordered,62,all woods
+Helical thickenings in fibres,feature,,64,modern only
+Septate fibres,ordered,non-septate,66,all woods
+Septate fibres,ordered,septate,65,all woods
+Parenchyma-like fibre bands,feature,,67,modern only
+Fibre wall thickness,ordered,very thin,68,modern only
+Fibre wall thickness,ordered,thin to thick,69,modern only
+Fibre wall thickness,ordered,very thick,70,modern only
+Parenchyma absent or rare,parenchyma,,75,all woods
+Parenchyma diffuse,parenchyma,,76,all woods
+Parenchyma diffuse-in-aggregates,parenchyma,,77,all woods
+Parenchyma scanty paratracheal,parenchyma,,78,all woods
+Parenchyma vasicentric,parenchyma,,79,all woods
+Parenchyma aliform,parenchyma,,80 81 82,all woods
+Parenchyma confluent,parenchyma,,83,all woods
+Parenchyma unilateral,parenchyma,,84,all woods
+Parenchyma bands over 3 cells wide,parenchyma,,85,all woods
+Parenchyma bands up to 3 cells wide,parenchyma,,86,all woods
+Parenchyma reticulate,parenchyma,,87,modern only
+Parenchyma scalariform,parenchyma,,88,modern only
+Parenchyma in marginal bands,parenchyma,,89,all woods
+Cells per parenchyma strand,ordered,fusiform,90,modern only
+Cells per parenchyma strand,ordered,2,91,modern only
+Cells per parenchyma strand,ordered,3-4,92,modern only
+Cells per parenchyma strand,ordered,5-8,93,modern only
+Cells per parenchyma strand,ordered,over 8,94,modern only
+Ray width,ordered,uniseriate,96,all woods
+Ray width,ordered,1-3 cells,97,all woods
+Ray width,ordered,4-10 cells,98,all woods
+Ray width,ordered,over 10 cells,99,all woods
+Multiseriate part as wide as uniseriate,feature,,100,all woods
+Aggregate rays,feature,,101,all woods
+Rays over 1 mm high,feature,,102,all woods
+Rays of two distinct sizes,feature,,103,all woods
+Ray composition,unordered,all procumbent,104,all woods
+Ray composition,unordered,all upright/square,105,all woods
+Ray composition,unordered,1 upright row,106,all woods
+Ray composition,unordered,2-4 upright rows,107,all woods
+Ray composition,unordered,over 4 upright rows,108,all woods
+Ray cells mixed throughout,feature,,109,modern only
+Sheath cells,feature,,110,all woods
+Tile cells,feature,,111,all woods
+Rays per mm,ordered,4 or fewer,114,all woods
+Rays per mm,ordered,4-12,115,all woods
+Rays per mm,ordered,12 or more,116,all woods
+Rayless wood,feature,,117,modern only
+Rays storied,feature,,303 118 119,all woods
+Axial parenchyma/vessels storied,feature,,120,all woods
+Fibres storied,feature,,121,modern only
+Irregularly storied,feature,,122,modern only
+Oil/mucilage cells in rays,feature,,124,all woods
+Oil/mucilage cells in axial parenchyma,feature,,125,all woods
+Oil/mucilage cells among fibres,feature,,126,all woods
+Axial canals,feature,,305 127 128 129,all woods
+Radial canals,feature,,130,all woods
+Traumatic canals,feature,,131,all woods
+Laticifers or tanniniferous tubes,feature,,132,modern only
+Included phloem,feature,,306 133 134,all woods
+Other cambial variants,feature,,135,modern only
+Prismatic crystals,feature,,136 137 138 139 140 141 142 143 307 308,all woods
+Crystals in ray cells,feature,,307 137 138 139 140,all woods
+Crystals in axial parenchyma,feature,,308 141 142,all woods
+Crystals in enlarged cells,feature,,156,all woods
+Crystals in fibres,feature,,143,modern only
+Druses,feature,,144 145 146 147 148,modern only
+Raphides,feature,,149,modern only
+Silica bodies,feature,,159 160 161 162,modern only

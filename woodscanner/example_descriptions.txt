@@ -1,0 +1,14 @@
+Descriptions from the earlier scripts, in the new format.
+Copy one into UNKNOWN_FEATURES in wood_scanner.R.
+
+Robinia zirkelii          (LEAVE_OUT "Robinia zirkelii"; group "Fabaceae")
+1 3 11 13 22 30 36 43 52 56 61 65 79 83 89 98 102v 104 106v 115 120
+
+Paraperseoxylon septatum  (LEAVE_OUT "Paraperseoxylon septatum"; group "Lauraceae")
+1 5 13 14 15 22 30v 47 52 61 65 79 80 83 97 104 106 115 124 126
+
+Wagon Bed                 (LEAVE_OUT "Wagon Bed"; group "Malvaceae")
+1 3v 4v 5v 10v 11v 13 25 30 41 49v 50 52 66 69 78 85 86 98 103 106 107 110v 111 115 131 6a 7a 8a 9a 19a 36a 45a 56a 60a 100a 101a 102a 109a 118a 120a 121a 122a 130a 136a 137a 141a 143a 144a 149a 156a 159a
+
+Yellowstone               (LEAVE_OUT "Yellowstone. Amethyst Mt18"; group "Malvaceae")
+1 4v 5v 10 11 13 25 26v 31 41 47 48 53 56 66 69 76 77 78 91 92 99 102 103 104v 106 107 108v 110v 114v 115v 119v 120 122 136 137 140 141 154 6a 7a 8a 9a 19a 36a 45a 60a 100a 101a 109a 111a 130a 131a 143a 144a 149a 156a 159a

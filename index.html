@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Test page: search engines are asked to skip it. -->
+<meta name="robots" content="noindex, nofollow">
+<title>WoodScanner test page | Jud Lab</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="blog.css">
+<style>
+.post.wide { max-width: none; }
+.ws-panel { border: 1px solid var(--line); border-radius: 8px; background: var(--bg-soft); padding: 4px 20px 20px; margin: 2rem 0; }
+.ws-panel h2 { border: 0; margin: 1rem 0 0; padding: 0; }
+.ws-panel label { display: block; font-weight: 600; margin: 1rem 0 0.3rem; }
+.ws-panel label.check { font-weight: 400; }
+.ws-panel .hint { font-size: 0.9rem; color: var(--text-soft); margin: 0.3rem 0 0; }
+.ws-panel input[type=text], .ws-panel textarea { width: 100%; max-width: 44rem; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--text-soft); border-radius: 4px; padding: 0.5rem 0.65rem; }
+.ws-panel textarea { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.95rem; }
+.ws-panel button { font: inherit; font-weight: 600; color: var(--bg); background: var(--accent); border: 0; border-radius: 4px; padding: 0.55rem 1.1rem; margin-top: 1.2rem; cursor: pointer; }
+.ws-panel button.plain { color: var(--accent); background: transparent; padding: 0; margin: 0; font-weight: 400; text-decoration: underline; }
+.ws-panel button:disabled { opacity: 0.5; cursor: default; }
+.ws-panel :focus-visible, .ws-text:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ws-panel summary { cursor: pointer; margin-top: 1.1rem; color: var(--accent); }
+.ws-status { min-height: 1.6em; margin: 0.8rem 0 0; }
+.ws-status.error { color: #b3261e; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .ws-status.error { color: #f2a59f; } }
+.ws-text { overflow: auto; max-height: 34rem; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; white-space: pre; }
+.ws-figure { margin: 1.75rem 0; }
+.ws-figure .sheet { background: #fff; border: 1px solid var(--line); border-radius: 4px; overflow: auto; max-height: 90vh; }
+.ws-figure canvas { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+.ws-files { font-size: 0.95rem; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="https://paleonate.github.io/index.html">Jud Lab <span>· Paleobotany</span></a>
+    <nav>
+      <a href="https://paleonate.github.io/index.html">Home</a>
+      <a href="https://paleonate.github.io/research.html">Research</a>
+      <a href="https://paleonate.github.io/publications.html">Publications</a>
+      <a href="https://paleonate.github.io/people.html">People</a>
+      <a href="https://paleonate.github.io/teaching.html">Teaching</a>
+      <a href="https://paleonate.github.io/gallery.html">Gallery</a>
+      <a href="https://paleonate.github.io/plants.html">Plant photos</a>
+      <a href="https://paleonate.github.io/blog.html">Blog</a>
+      <a href="https://paleonate.github.io/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article class="post wide">
+  <h1>WoodScanner test page</h1>
+  <div class="date">December 30, 2026</div>
+
+  <p>WoodScanner compares the description of an unknown wood with the records in the <a href="https://insidewood.lib.ncsu.edu/search">InsideWood</a> database. It lists the most similar families first. You then choose a family, and it shows which genera are most similar and which characters differ. The results are woods to compare with your specimen, not an identification. A mismatch with a fossil may mean that the feature was not described, so check important ones in the original publication.</p>
+
+  <p>This page is for invited testers. Please do not share the link. The script runs on your own computer, inside the browser, so your descriptions are not sent anywhere. The first run downloads R, which can take a minute.</p>
+
+  <div class="ws-panel" id="data-panel" hidden>
+    <h2>InsideWood data</h2>
+    <p>The InsideWood data did not load. Please open this page with the complete private link you were sent. If you have your own copies of the data, you can choose them here instead: <b>AllMH.tsv</b> (modern hardwoods) and <b>AllFH.tsv</b> (fossil hardwoods). You only need to do this once in this browser.</p>
+    <input type="file" id="files" multiple accept=".tsv,.txt" aria-label="InsideWood files">
+    <p class="ws-status" id="data-status" role="status"></p>
+    <p class="hint">These are the InsideWood exports of all modern and all fossil hardwoods, from the search &ldquo;1p 2p&rdquo; with 1 allowable mismatch. Files you choose stay on your computer.</p>
+  </div>
+
+  <form class="ws-panel" id="form-1">
+    <h2>1. Describe your wood</h2>
+    <label for="features">InsideWood features</label>
+    <textarea id="features" rows="3" spellcheck="false" autocapitalize="off" aria-describedby="features-hint"></textarea>
+    <p class="hint" id="features-hint">Feature numbers separated by spaces: <code>13</code> or <code>13p</code> present, <code>13v</code> variable, <code>13a</code> looked for and absent, <code>13?</code> not sure. Features you leave out are treated as not recorded. At least 10 characters are needed.</p>
+    <p class="hint"><button type="button" class="plain" id="example">Fill in an example: <i>Robinia zirkelii</i></button></p>
+    <label for="name">Name for the figures</label>
+    <input type="text" id="name" autocomplete="off" placeholder="Unknown wood">
+    <details>
+      <summary>More options</summary>
+      <label for="leave-out">Leave out records named</label>
+      <input type="text" id="leave-out" autocomplete="off" aria-describedby="leave-hint">
+      <p class="hint" id="leave-hint">If your wood is already in InsideWood, write its name here so that it is not compared with itself.</p>
+      <label class="check"><input type="checkbox" id="modern-only"> My wood is modern: also use the features InsideWood records only for modern woods</label>
+    </details>
+    <button type="submit" id="run-1">Find similar families</button>
+    <p class="ws-status" id="status-1" role="status"></p>
+  </form>
+  <div id="results-1"></div>
+
+  <form class="ws-panel" id="form-2" hidden>
+    <h2>2. Choose a family</h2>
+    <label for="group">Family or genus</label>
+    <input type="text" id="group" list="families" autocomplete="off" aria-describedby="group-hint">
+    <datalist id="families"></datalist>
+    <p class="hint" id="group-hint">Any family or genus in InsideWood, such as <code>Fabaceae</code>. Separate several with commas. Large families can take up to a minute.</p>
+    <button type="submit" id="run-2">Compare this family</button>
+    <p class="ws-status" id="status-2" role="status"></p>
+  </form>
+  <div id="results-2"></div>
+
+  <h2>Send feedback</h2>
+  <p>Please tell me what was confusing, and which results looked wrong. It helps to include the features you entered and the family you chose. My address is on the <a href="https://paleonate.github.io/contact.html">contact page</a>.</p>
+
+  <h2>Credits</h2>
+  <p>Data: InsideWood (Wheeler 2011; Wheeler et al. 2020), used here for testing with permission from Elisabeth Wheeler. Please do not redistribute the data. Tree: Smith and Brown (2018), from V.PhyloMaker2 (Jin and Qian 2022). The script and full references are in the <a href="https://github.com/PaleoNate/woodscanner-test/blob/main/woodscanner/README.md">WoodScanner notes</a>.</p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>Dr. Nathan A. Jud · Paleobotany</div>
+    <div class="footer-links">
+      <a href="https://github.com/PaleoNate">GitHub</a>
+      <a href="https://twitter.com/PaleoNate">Twitter</a>
+      <a href="https://www.instagram.com/paleonate/">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+
+<script type="module" src="woodscanner/page.js"></script>
+</body>
+</html>
