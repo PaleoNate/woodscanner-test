@@ -56,9 +56,17 @@
   <h1>WoodScanner test page</h1>
   <div class="date">December 30, 2026</div>
 
-  <p>WoodScanner compares the description of an unknown wood with the records in the <a href="https://insidewood.lib.ncsu.edu/search">InsideWood</a> database. It lists the most similar families first. You then choose a family, and it shows which genera are most similar and which characters differ. The results are woods to compare with your specimen, not an identification. A mismatch with a fossil may mean that the feature was not described, so check important ones in the original publication.</p>
+  <p>WoodScanner is a companion to <a href="https://insidewood.lib.ncsu.edu/search" target="_blank" rel="noopener">InsideWood</a>, the wood anatomy database at NC State University Libraries. It compares the description of an unknown wood with the InsideWood records. It lists the most similar families first. You then choose a family, and it shows which genera are most similar and which characters differ. The results are woods to compare with your specimen, not an identification. A mismatch with a fossil may mean that the feature was not described, so check important ones in the original publication.</p>
 
   <p>This page is for invited testers. Please do not share the link. The script runs on your own computer, inside the browser, so your descriptions are not sent anywhere. The first run downloads R, which can take a minute.</p>
+
+  <p id="count-note" hidden>This page counts clicks on its links to InsideWood and its donation page, to show how often WoodScanner sends people there. The counts are made with <a href="https://www.goatcounter.com/">GoatCounter</a>, without cookies, and never include your description or results.</p>
+
+  <section class="ws-panel">
+    <h2>Start with InsideWood</h2>
+    <p>Search your features with the <a href="https://insidewood.lib.ncsu.edu/search" target="_blank" rel="noopener">InsideWood key</a> first. If it returns a short list, compare your wood with those descriptions and images.</p>
+    <p>If the list is too long to know where to begin, enter the same features below. WoodScanner suggests which families, genera and characters to compare first. Then return to InsideWood to check them against the descriptions and images.</p>
+  </section>
 
   <div class="ws-panel" id="data-panel" hidden>
     <h2>InsideWood data</h2>
@@ -99,11 +107,23 @@
   </form>
   <div id="results-2"></div>
 
+  <section class="ws-panel">
+    <h2>Credit and support InsideWood</h2>
+    <p>Every wood record compared here comes from InsideWood. If WoodScanner helps your work, please cite InsideWood:</p>
+    <ul>
+      <li>InsideWood. 2004-onwards. Published on the Internet. <a href="https://insidewood.lib.ncsu.edu/search" target="_blank" rel="noopener">http://insidewood.lib.ncsu.edu/search</a> [accessed 1 December 2026, the date of the records used here].</li>
+      <li>Wheeler, E.A. 2011. InsideWood &ndash; a web resource for hardwood identification. <i>IAWA Journal</i> 32(2): 199&ndash;211.</li>
+      <li>Wheeler, E.A., P.E. Gasson, &amp; P. Baas. 2020. Using the InsideWood web site: potentials and pitfalls. <i>IAWA Journal</i> 41(4): 412&ndash;462.</li>
+    </ul>
+    <p><a href="https://insidewood.lib.ncsu.edu/contactcontribute" target="_blank" rel="noopener">Contribute descriptions, corrections or images</a></p>
+    <p><a href="https://www.lib.ncsu.edu/giving/givingform/give.php?gift=donation" target="_blank" rel="noopener">Donate through the Friends of the Library</a>. On the form, choose the Honor, Memory or Support Information button and enter InsideWood as the honoree.</p>
+  </section>
+
   <h2>Send feedback</h2>
   <p>Please tell me what was confusing, and which results looked wrong. It helps to include the features you entered and the family you chose. My address is on the <a href="https://paleonate.github.io/contact.html">contact page</a>.</p>
 
   <h2>Credits</h2>
-  <p>Data: InsideWood (Wheeler 2011; Wheeler et al. 2020), used here for testing with permission from Elisabeth Wheeler. Please do not redistribute the data. Tree: Smith and Brown (2018), from V.PhyloMaker2 (Jin and Qian 2022). The script and full references are in the <a href="https://github.com/PaleoNate/woodscanner-test/blob/main/woodscanner/README.md">WoodScanner notes</a>.</p>
+  <p>InsideWood data are used here for testing with permission from Elisabeth Wheeler. Please do not redistribute the data. Tree: Smith and Brown (2018), from V.PhyloMaker2 (Jin and Qian 2022). The script and full references are in the <a href="https://github.com/PaleoNate/woodscanner-test/blob/main/woodscanner/README.md">WoodScanner notes</a>.</p>
 </article>
 </main>
 

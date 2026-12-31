@@ -7,6 +7,10 @@ const HERE  = new URL('.', import.meta.url);
 const WORK  = '/home/web_user/';
 const DATA  = { modern: 'AllMH.tsv', fossil: 'AllFH.tsv' };
 
+// Your GoatCounter site name, which is "abc" if your counter is at abc.goatcounter.com.
+// While this is empty, no clicks are counted.
+const COUNTER = 'paleonate';
+
 const $ = id => document.getElementById(id);
 const say = (id, text, error = false) => {
   $(id).textContent = text;
@@ -246,6 +250,26 @@ $('example').addEventListener('click', () => {
   $('leave-out').value = 'Robinia zirkelii';
   $('group').value = 'Fabaceae';
 });
+
+// ---------- Count clicks to InsideWood ----------
+
+// Sends only a label for the link, such as "insidewood/search". Every click counts once.
+function countClick(event) {
+  const link = event.target.closest?.('a[href]');
+  if (!link || event.button > 1) return;             // left and middle clicks only
+  const { hostname, pathname } = link;
+  const label = hostname === 'insidewood.lib.ncsu.edu' ? 'insidewood' + pathname
+    : hostname === 'www.lib.ncsu.edu' && pathname.startsWith('/giving') ? 'donate' : '';
+  if (!label) return;
+  const click = new URLSearchParams({ p: label, t: label, e: 'true', ns: 'true', rnd: Math.random().toString(36).slice(2) });
+  navigator.sendBeacon(`https://${COUNTER}.goatcounter.com/count?${click}`);
+}
+
+if (COUNTER) {
+  $('count-note').hidden = false;
+  document.addEventListener('click', countClick);
+  document.addEventListener('auxclick', countClick);
+}
 
 const looking = findData();
 window.addEventListener('hashchange', () => location.reload());
